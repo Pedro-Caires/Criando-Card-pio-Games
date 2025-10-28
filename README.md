@@ -23,4 +23,4 @@ test: adicionar testes unitários para o service de pedidos,Foram adicionados no
 
 chore: criar um novo projeto, atualizar dependências no package.json,Tarefa de manutenção que não afeta o código do aplicativo.
 
-style: ajustar indentação no arquivo main.css,Mudança apenas de estilo/formatação.
+style: ajustar indentação no arquivo main.css,Mudança apenas de estilo/formatação.# Criando-Card-pio-Games
